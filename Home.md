@@ -1,4 +1,4 @@
-Welcome to the ML-Docker-Jenkins wiki!
+
 # Topic meetings
 - [Meet-09-02-2022](Meet-09-02-2022)
 
